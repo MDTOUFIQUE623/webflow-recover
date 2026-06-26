@@ -13,7 +13,7 @@ class AssetType(Enum):
     VIDEO = "video"
     JSON = "json"
     OTHER = "other"
-
+    AUDIO = "audio"
 
 @dataclass
 class Asset:
